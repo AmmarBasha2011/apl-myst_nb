@@ -1,0 +1,20 @@
+{
+  "name": "myst_nb",
+  "package": "myst-nb",
+  "version": "1.0.0",
+  "title": "مكتبة myst_nb — مكتبة myst_nb للغة APL للغة APL",
+  "description": "مكتبة myst_nb للغة APL. كلمات عربية للغة APL تلف حزمة myst_nb.",
+  "entry": "myst_nb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "myst-nb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "myst_nb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-myst_nb"
+}
